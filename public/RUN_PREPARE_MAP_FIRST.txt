@@ -1,0 +1,1 @@
+Run `npm run prepare-map` in the project terminal. It will create district4.geojson here.
